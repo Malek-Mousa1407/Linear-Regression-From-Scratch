@@ -2,7 +2,7 @@
 
 A pure Python implementation of Linear Regression using **Gradient Descent**. 
 
-This project builds the machine learning algorithm entirely from the ground up without using `scikit-learn`, focusing on the mathematical underpinnings of optimization, data normalization, and vectorization.
+This project builds the machine learning algorithm entirely from the ground up **without using** `scikit-learn`, focusing on the mathematical underpinnings of optimization, data normalization, and vectorization.
 
 ## 🚀 Features
 
